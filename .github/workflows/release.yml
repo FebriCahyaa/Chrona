@@ -40,7 +40,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Label from conventional title
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
 
   draft:
     name: Update release draft
@@ -52,7 +52,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Draft next stable release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           commitish: stable
 
